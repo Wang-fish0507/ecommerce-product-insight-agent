@@ -1,0 +1,38 @@
+[
+  {
+    "product_id": "P-5001",
+    "product_name": "AirNest Mini Desk Fan",
+    "comment_id": "R-5001",
+    "content": "Small but powerful. Airflow is strong enough for a work desk.",
+    "rating": 5,
+    "created_at": "2026-03-01T00:00:00",
+    "sku": "AN-MINI-WHITE",
+    "brand": "AirNest",
+    "category": "Home",
+    "source": "demo"
+  },
+  {
+    "product_id": "P-5001",
+    "product_name": "AirNest Mini Desk Fan",
+    "comment_id": "R-5002",
+    "content": "The fan is quiet on low speed, but a little noisy on the highest setting.",
+    "rating": 4,
+    "created_at": "2026-03-02T00:00:00",
+    "sku": "AN-MINI-WHITE",
+    "brand": "AirNest",
+    "category": "Home",
+    "source": "demo"
+  },
+  {
+    "product_id": "P-5001",
+    "product_name": "AirNest Mini Desk Fan",
+    "comment_id": "R-5003",
+    "content": "USB power is convenient, though the tilt angle could be wider.",
+    "rating": 3,
+    "created_at": "2026-03-03T00:00:00",
+    "sku": "AN-MINI-WHITE",
+    "brand": "AirNest",
+    "category": "Home",
+    "source": "demo"
+  }
+]

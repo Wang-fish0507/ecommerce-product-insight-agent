@@ -1,0 +1,11 @@
+product_id,product_name,comment_id,content,rating,created_at,sku,brand,category,source
+P-4001,GlowBrew Portable Coffee Maker,R-4001,"Compact size and easy to carry for business trips. Coffee flavor is better than I expected.",5,2026-03-01,GB-STD,GlowBrew,Kitchen,demo
+P-4001,GlowBrew Portable Coffee Maker,R-4002,"Heating is fast, but the battery only supports two full brews before recharge.",4,2026-03-02,GB-STD,GlowBrew,Kitchen,demo
+P-4001,GlowBrew Portable Coffee Maker,R-4003,"Build quality feels solid and cleaning is simple after each use.",5,2026-03-03,GB-STD,GlowBrew,Kitchen,demo
+P-4001,GlowBrew Portable Coffee Maker,R-4004,"The water tank is a bit small, so it is not ideal for people who want a large cup.",3,2026-03-04,GB-STD,GlowBrew,Kitchen,demo
+P-4001,GlowBrew Portable Coffee Maker,R-4005,"Great for travel and office use. The design looks premium and modern.",5,2026-03-05,GB-STD,GlowBrew,Kitchen,demo
+P-4001,GlowBrew Portable Coffee Maker,R-4006,"Sometimes the lid is hard to lock and I worry it may leak in a backpack.",2,2026-03-06,GB-STD,GlowBrew,Kitchen,demo
+P-4001,GlowBrew Portable Coffee Maker,R-4007,"Very convenient for hotel stays. Espresso is surprisingly rich for a portable device.",5,2026-03-07,GB-STD,GlowBrew,Kitchen,demo
+P-4001,GlowBrew Portable Coffee Maker,R-4008,"Charging speed is okay, but the product gets a little warm after repeated use.",3,2026-03-08,GB-STD,GlowBrew,Kitchen,demo
+P-4001,GlowBrew Portable Coffee Maker,R-4009,"I like the one-button workflow. It is easy enough for beginners.",4,2026-03-09,GB-STD,GlowBrew,Kitchen,demo
+P-4001,GlowBrew Portable Coffee Maker,R-4010,"Good concept, but the brew noise is louder than expected early in the morning.",3,2026-03-10,GB-STD,GlowBrew,Kitchen,demo

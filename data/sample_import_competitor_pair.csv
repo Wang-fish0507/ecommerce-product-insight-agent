@@ -1,0 +1,21 @@
+product_id,product_name,comment_id,content,rating,created_at,sku,brand,category,source
+P-6101,FreshBrew Capsule Coffee Machine,R-6101,"Coffee extraction is fast and the crema looks great. Very suitable for office mornings.",5,2026-03-01,FB-CAPSULE-STD,FreshBrew,Kitchen,demo
+P-6101,FreshBrew Capsule Coffee Machine,R-6102,"The machine is compact and fits a small kitchen counter nicely.",5,2026-03-02,FB-CAPSULE-STD,FreshBrew,Kitchen,demo
+P-6101,FreshBrew Capsule Coffee Machine,R-6103,"Operation is simple, but the water tank needs refilling too often.",3,2026-03-03,FB-CAPSULE-STD,FreshBrew,Kitchen,demo
+P-6101,FreshBrew Capsule Coffee Machine,R-6104,"Coffee temperature is stable and flavor is consistent across capsules.",4,2026-03-04,FB-CAPSULE-STD,FreshBrew,Kitchen,demo
+P-6101,FreshBrew Capsule Coffee Machine,R-6105,"The body looks premium, but the drip tray scratches easily.",3,2026-03-05,FB-CAPSULE-STD,FreshBrew,Kitchen,demo
+P-6101,FreshBrew Capsule Coffee Machine,R-6106,"Great for quick use before work. Cleanup is easier than expected.",5,2026-03-06,FB-CAPSULE-STD,FreshBrew,Kitchen,demo
+P-6101,FreshBrew Capsule Coffee Machine,R-6107,"Pump noise is noticeable early in the morning, which may bother roommates.",2,2026-03-07,FB-CAPSULE-STD,FreshBrew,Kitchen,demo
+P-6101,FreshBrew Capsule Coffee Machine,R-6108,"Capsule compatibility is good and there are many flavor options.",4,2026-03-08,FB-CAPSULE-STD,FreshBrew,Kitchen,demo
+P-6101,FreshBrew Capsule Coffee Machine,R-6109,"The brew button feels responsive, though the cable is a little short.",4,2026-03-09,FB-CAPSULE-STD,FreshBrew,Kitchen,demo
+P-6101,FreshBrew Capsule Coffee Machine,R-6110,"A little expensive upfront, but convenient enough that I still recommend it.",4,2026-03-10,FB-CAPSULE-STD,FreshBrew,Kitchen,demo
+P-6201,BeanCraft Mini Espresso Maker,R-6201,"Espresso flavor is strong and rich. It works especially well with freshly ground beans.",5,2026-03-01,BC-MINI-STD,BeanCraft,Kitchen,demo
+P-6201,BeanCraft Mini Espresso Maker,R-6202,"The manual pressure system takes practice, but the result is impressive.",4,2026-03-02,BC-MINI-STD,BeanCraft,Kitchen,demo
+P-6201,BeanCraft Mini Espresso Maker,R-6203,"Portability is excellent for travel and camping use.",5,2026-03-03,BC-MINI-STD,BeanCraft,Kitchen,demo
+P-6201,BeanCraft Mini Espresso Maker,R-6204,"Cleanup takes longer than capsule machines, so daily office use feels less convenient.",3,2026-03-04,BC-MINI-STD,BeanCraft,Kitchen,demo
+P-6201,BeanCraft Mini Espresso Maker,R-6205,"The materials feel durable and well designed.",4,2026-03-05,BC-MINI-STD,BeanCraft,Kitchen,demo
+P-6201,BeanCraft Mini Espresso Maker,R-6206,"If the grind size is wrong, extraction quality drops a lot.",3,2026-03-06,BC-MINI-STD,BeanCraft,Kitchen,demo
+P-6201,BeanCraft Mini Espresso Maker,R-6207,"Very good for coffee enthusiasts who want control over flavor.",5,2026-03-07,BC-MINI-STD,BeanCraft,Kitchen,demo
+P-6201,BeanCraft Mini Espresso Maker,R-6208,"Water capacity is limited and not suitable for people who want a large cup.",3,2026-03-08,BC-MINI-STD,BeanCraft,Kitchen,demo
+P-6201,BeanCraft Mini Espresso Maker,R-6209,"No electricity needed is a huge plus for travel scenarios.",5,2026-03-09,BC-MINI-STD,BeanCraft,Kitchen,demo
+P-6201,BeanCraft Mini Espresso Maker,R-6210,"Learning curve is higher than expected, and beginners may feel frustrated at first.",2,2026-03-10,BC-MINI-STD,BeanCraft,Kitchen,demo

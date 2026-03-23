@@ -1,0 +1,21 @@
+product_id,product_name,comment_id,content,rating,created_at,sku,brand,category,source
+P-2001,Nova ANC Headphones,R-2001,"The soundstage is wide and music feels lively. Battery life is average though.",4,2026-02-10,NVA-ANC,Nova,Audio,amazon
+P-2001,Nova ANC Headphones,R-2002,"Strong noise cancelling for flights, but the clamp force is too tight for me.",3,2026-02-11,NVA-ANC,Nova,Audio,amazon
+P-2001,Nova ANC Headphones,R-2003,"Build quality feels sturdy and premium. Controls are intuitive.",5,2026-02-12,NVA-ANC,Nova,Audio,amazon
+P-2001,Nova ANC Headphones,R-2004,"Battery drains faster than expected and the app occasionally freezes.",2,2026-02-13,NVA-ANC,Nova,Audio,amazon
+P-2001,Nova ANC Headphones,R-2005,"Comfort is fine for short sessions, but ears get hot quickly.",3,2026-02-14,NVA-ANC,Nova,Audio,amazon
+P-2001,Nova ANC Headphones,R-2006,"Call quality is clear and the mic blocks background chatter well.",4,2026-02-15,NVA-ANC,Nova,Audio,amazon
+P-2001,Nova ANC Headphones,R-2007,"Excellent detail in vocals. Price feels slightly high compared with similar models.",4,2026-02-16,NVA-ANC,Nova,Audio,amazon
+P-2001,Nova ANC Headphones,R-2008,"One hinge cracked after a month, so I had to request a refund.",1,2026-02-17,NVA-ANC,Nova,Audio,amazon
+P-2001,Nova ANC Headphones,R-2009,"ANC is reliable and commuting is much calmer now.",5,2026-02-18,NVA-ANC,Nova,Audio,amazon
+P-2001,Nova ANC Headphones,R-2010,"The carrying pouch is basic, but the headset itself sounds great.",4,2026-02-19,NVA-ANC,Nova,Audio,amazon
+P-3001,AeroLite Sleep Earbuds,R-3001,"Very light and comfortable to wear while sleeping. Battery lasts through the night.",5,2026-02-10,AER-SLP,AeroLite,Audio,amazon
+P-3001,AeroLite Sleep Earbuds,R-3002,"Sound masking is gentle and helps me fall asleep faster.",5,2026-02-11,AER-SLP,AeroLite,Audio,amazon
+P-3001,AeroLite Sleep Earbuds,R-3003,"The companion app is confusing and I had trouble finding the right sound profile.",3,2026-02-12,AER-SLP,AeroLite,Audio,amazon
+P-3001,AeroLite Sleep Earbuds,R-3004,"Charging case feels cheap and one bud stopped charging twice already.",2,2026-02-13,AER-SLP,AeroLite,Audio,amazon
+P-3001,AeroLite Sleep Earbuds,R-3005,"Low profile fit is excellent for side sleepers.",5,2026-02-14,AER-SLP,AeroLite,Audio,amazon
+P-3001,AeroLite Sleep Earbuds,R-3006,"Audio quality is fine for white noise, but not for music.",3,2026-02-15,AER-SLP,AeroLite,Audio,amazon
+P-3001,AeroLite Sleep Earbuds,R-3007,"Great for travel and hotel stays because they are tiny and easy to pack.",4,2026-02-16,AER-SLP,AeroLite,Audio,amazon
+P-3001,AeroLite Sleep Earbuds,R-3008,"Battery indicator in the app is inaccurate and caused one night of dead earbuds.",2,2026-02-17,AER-SLP,AeroLite,Audio,amazon
+P-3001,AeroLite Sleep Earbuds,R-3009,"Super comfortable and does not create pressure points on the pillow.",5,2026-02-18,AER-SLP,AeroLite,Audio,amazon
+P-3001,AeroLite Sleep Earbuds,R-3010,"I like the concept, but the Bluetooth connection can be slow after waking up.",3,2026-02-19,AER-SLP,AeroLite,Audio,amazon

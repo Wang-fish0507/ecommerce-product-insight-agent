@@ -1,0 +1,2 @@
+product_id,product_name,comment_id,content,rating,created_at,sku,brand,category,source
+P-0001,Your Product Name,R-0001,"Write one review comment here.",5,2026-03-01,SKU-EXAMPLE,YourBrand,YourCategory,manual

@@ -1,0 +1,11 @@
+product_id,product_name,comment_id,content,rating,created_at,sku,brand,category,source
+P-1001,Orbit Noise-Cancelling Headphones,R-1001,"Battery life is excellent and I can finish a whole workday without charging. The fit is comfortable for long meetings.",5,2026-02-10,OBT-STD,Orbit,Audio,amazon
+P-1001,Orbit Noise-Cancelling Headphones,R-1002,"Noise cancelling works well on the subway, but the ear cups feel warm after two hours.",4,2026-02-11,OBT-STD,Orbit,Audio,amazon
+P-1001,Orbit Noise-Cancelling Headphones,R-1003,"The sound is balanced and podcasts are clear. The case also feels premium.",5,2026-02-12,OBT-STD,Orbit,Audio,amazon
+P-1001,Orbit Noise-Cancelling Headphones,R-1004,"Microphone quality is just okay and teammates said my voice sounded distant during calls.",3,2026-02-13,OBT-STD,Orbit,Audio,amazon
+P-1001,Orbit Noise-Cancelling Headphones,R-1005,"Comfort is good, but the hinge feels a bit loose and I worry about durability.",3,2026-02-14,OBT-STD,Orbit,Audio,amazon
+P-1001,Orbit Noise-Cancelling Headphones,R-1006,"Great value for the price. Setup was smooth and Bluetooth pairing was instant.",5,2026-02-15,OBT-STD,Orbit,Audio,amazon
+P-1001,Orbit Noise-Cancelling Headphones,R-1007,"The app is simple and EQ presets help. I wish the transparency mode were a little stronger.",4,2026-02-16,OBT-STD,Orbit,Audio,amazon
+P-1001,Orbit Noise-Cancelling Headphones,R-1008,"After one week the right side started making a soft crackle noise, which is disappointing.",2,2026-02-17,OBT-STD,Orbit,Audio,amazon
+P-1001,Orbit Noise-Cancelling Headphones,R-1009,"Battery remains strong even after travel. Foldable design makes it easy to pack.",5,2026-02-18,OBT-STD,Orbit,Audio,amazon
+P-1001,Orbit Noise-Cancelling Headphones,R-1010,"Very comfortable pads and the bass is fun without being muddy.",5,2026-02-19,OBT-STD,Orbit,Audio,amazon
